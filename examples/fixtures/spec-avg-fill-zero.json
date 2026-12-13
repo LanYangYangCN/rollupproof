@@ -1,0 +1,14 @@
+{
+  "anchor": "2026-12-01T00:00:00Z",
+  "range": [
+    "2026-12-01T00:00:00Z",
+    "2026-12-01T06:00:00Z"
+  ],
+  "rollup": {
+    "width": "1h",
+    "aggregate": "avg",
+    "field": "value",
+    "boundary": "left-closed",
+    "fill": "zero"
+  }
+}
